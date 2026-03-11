@@ -1,0 +1,68 @@
+.one{
+    text-align: center;
+    padding: 50px;
+}
+.bt1{   
+    color: white;
+background-color: green;
+border-radius: 10px;
+padding: 10px 80px;
+text-align: center;
+margin: 2px ;
+font-size: medium;
+font-family: Bold;
+ }
+ .bt2{
+ color: white;
+background-color: green;
+border-radius: 10px;
+padding: 10px 80px;
+text-align: center;
+font-size: medium;
+ }
+.bt3{
+    background-color: blue;
+    color:rgb(255, 255, 255);
+    padding: 10px 110px;
+    border-radius: 20px;
+    font-family: Bold;
+    font-size: medium;
+}
+.bt4{
+    background-color:white;
+    color: black;
+    padding: 10px 110px;
+    border-radius: 20px;
+    font-size: medium;
+    margin: 10px;
+    font-family:  Bold;
+    font-style: italic;
+}
+.bt5{
+     background-color:black;
+    color: white;
+    padding: 20px 40px;
+    border-radius: 20px;
+    font-size: medium;
+    margin: 5px;
+}
+.bt6{
+background-color: white ;
+border-color: rgb(101, 131, 220);
+text-align: center;
+color:rgb(101, 131, 220) ;
+padding: 15px 20px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+margin: 5px;
+font-size: medium;
+font-weight: 200;
+}
+.bt7{
+    background: linear-gradient(to right, blue,rgb(237, 13, 144));
+    padding: 10px 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    text-align: center;
+    border-radius: 10px;
+
+}
